@@ -1,0 +1,200 @@
+{
+  "task2_sparse24_k2e_soc50": {
+    "weights": "checkpoints/task2_sparse24_k2e_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse24_k2e_soc100": {
+    "weights": "checkpoints/task2_sparse24_k2e_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse24_k2p_soc50": {
+    "weights": "checkpoints/task2_sparse24_k2p_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse24_k2p_soc100": {
+    "weights": "checkpoints/task2_sparse24_k2p_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse24_panb_soc50": {
+    "weights": "checkpoints/task2_sparse24_panb_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse24_panb_soc100": {
+    "weights": "checkpoints/task2_sparse24_panb_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_k2e_soc50": {
+    "weights": "checkpoints/task2_sparse45_k2e_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_k2e_soc100": {
+    "weights": "checkpoints/task2_sparse45_k2e_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_k2p_soc50": {
+    "weights": "checkpoints/task2_sparse45_k2p_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_k2p_soc100": {
+    "weights": "checkpoints/task2_sparse45_k2p_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_panb_soc50": {
+    "weights": "checkpoints/task2_sparse45_panb_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse45_panb_soc100": {
+    "weights": "checkpoints/task2_sparse45_panb_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_k2e_soc50": {
+    "weights": "checkpoints/task2_sparse60_k2e_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_k2e_soc100": {
+    "weights": "checkpoints/task2_sparse60_k2e_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_k2p_soc50": {
+    "weights": "checkpoints/task2_sparse60_k2p_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_k2p_soc100": {
+    "weights": "checkpoints/task2_sparse60_k2p_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_panb_soc50": {
+    "weights": "checkpoints/task2_sparse60_panb_soc50.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  },
+  "task2_sparse60_panb_soc100": {
+    "weights": "checkpoints/task2_sparse60_panb_soc100.weights.h5",
+    "time_scale_days": 3864.0259309067,
+    "history": 100,
+    "overlap": 2,
+    "layers": [
+      3,
+      3
+    ],
+    "lr": 0.01
+  }
+}

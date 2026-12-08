@@ -1,0 +1,26 @@
+{
+  "platform": "Linux CPU, Python 3.10.12",
+  "gru_max_abs_diff_by_scenario": {
+    "task2_sparse24_k2e_soc50": 4.9908410737486975e-11,
+    "task2_sparse24_k2e_soc100": 5.964496463395363e-08,
+    "task2_sparse24_k2p_soc50": 4.978029100044523e-11,
+    "task2_sparse24_k2p_soc100": 5.964304805594622e-08,
+    "task2_sparse24_panb_soc50": 4.9121151590725276e-11,
+    "task2_sparse24_panb_soc100": 5.964685068082787e-08,
+    "task2_sparse45_k2e_soc50": 4.8828052712224235e-11,
+    "task2_sparse45_k2e_soc100": 5.963442983869527e-08,
+    "task2_sparse45_k2p_soc50": 5.959832771740281e-08,
+    "task2_sparse45_k2p_soc100": 5.964786375933784e-08,
+    "task2_sparse45_panb_soc50": 4.874267656163056e-11,
+    "task2_sparse45_panb_soc100": 5.96518432427473e-08,
+    "task2_sparse60_k2e_soc50": 4.959721522368454e-11,
+    "task2_sparse60_k2e_soc100": 4.999389791038311e-11,
+    "task2_sparse60_k2p_soc50": 4.9548254388298574e-11,
+    "task2_sparse60_k2p_soc100": 4.963374156119471e-11,
+    "task2_sparse60_panb_soc50": 4.9291903891912625e-11,
+    "task2_sparse60_panb_soc100": 5.9602624502552715e-08
+  },
+  "time_llm_synthetic_forwards": 18,
+  "windows_wheels": 168,
+  "ablation_gru_checkpoints": 270
+}

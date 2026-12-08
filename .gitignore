@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+forecast.json
+battery_aging_agent_workspace/product/input/
+battery_aging_agent_workspace/product/test_inputs/
+battery_aging_agent_workspace/product/jobs/
+battery_aging_agent_workspace/product/output/
+battery_aging_agent_workspace/product/_tmp*
+Data_Comparison (Task 2)/Training_Data/
+Data_Comparison (Task 2)/1.Data_Preprocessing/ICWERX_cells.*
+Data_Comparison (Task 2)/1.Data_Preprocessing/json_files/
+battery_aging_agent_workspace/preprocessing/ICWERX_cells.*
+battery_aging_agent_workspace/preprocessing/json_files/
+battery_aging_agent_workspace/models/Training_Data/

@@ -1,0 +1,5 @@
+Task 2 commands for a new Linux account
+
+Run one section at a time in the remote SSH terminal. The second section requires your own input.json. Training is optional. For all 18 training scenarios, omit the --only and epoch arguments.
+
+
