@@ -2,4 +2,30 @@ Task 2 commands for a new Linux account
 
 Run one section at a time in the remote SSH terminal. The second section requires your own input.json. Training is optional. For all 18 training scenarios, omit the --only and epoch arguments.
 
+Run your first forecast on Linux
+--------------------------------
+git clone https://github.com/Zhaoy177/battery-aging-prediction.git
+cd battery-aging-prediction
+python3.10 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+MPLBACKEND=Agg python predict_task2.py --scenario task2_sparse24_k2e_soc50
 
+Predict using a measured cell history
+-------------------------------------
+python -c 'import json; print(json.load(open("profiles.json"))["task2_sparse24_k2e_soc50"]["history"])'
+MPLBACKEND=Agg python predict_task2.py --scenario task2_sparse24_k2e_soc50 --input input.json > forecast.json
+
+Prepare the data and train on Linux
+-----------------------------------
+python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements-training.txt
+python -m pip check
+python -m zipfile -e data/task2_training_inputs.zip .
+python battery_aging_agent_workspace/product/build_task2_multichem_bundles.py
+
+export MPLBACKEND=Agg OMP_NUM_THREADS=2 TF_NUM_INTRAOP_THREADS=2 TF_NUM_INTEROP_THREADS=1
+python battery_aging_agent_workspace/product/run_task2_multichem_suite.py \
+  --only task2_sparse24_k2e_soc50_product_bundle \
+  --gru-epochs 1 --tinybert-epochs 1 --tinybert-baseline-epochs 1
